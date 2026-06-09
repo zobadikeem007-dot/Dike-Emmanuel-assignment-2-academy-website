@@ -1,0 +1,139 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background: #1e3a8a;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+}
+
+.hero {
+    text-align: center;
+    padding: 20px;
+}
+
+.hero img {
+    width: 90%;
+    border-radius: 10px;
+}
+
+.courses {
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+}
+
+.courses div {
+    text-align: center;
+}
+
+.courses img {
+    width: 150px;
+    border-radius: 10px;
+}
+
+footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}a
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f4f6f9;
+    color: #333;
+}
+
+/* HEADER */
+h1 {
+    background: #1e3a8a;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    margin: 0;
+}
+
+/* NAVIGATION */
+p a {
+    text-decoration: none;
+    color: white;
+    background: #2563eb;
+    padding: 8px 12px;
+    margin: 3px;
+    border-radius: 5px;
+    display: inline-block;
+}
+
+p a:hover {
+    background: #1e40af;
+}
+
+/* CONTENT */
+p {
+    padding: 10px 20px;
+    font-size: 16px;
+}
+
+/* SECTION LINE */
+hr {
+    margin: 10px 20px;
+}
+
+/* LISTS */
+ul {
+    margin: 20px;
+    padding: 10px;
+    background: white;
+    border-radius: 10px;
+    width: fit-content;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* CONTACT TEXT */
+.contact-box {
+    background: white;
+    margin: 20px;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}a
+.hero {
+    text-align: center;
+    padding: 30px;
+    background: linear-gradient(to right, #1e3a8a, #2563eb);
+    color: white;
+}
+
+.box-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    padding: 20px;
+}
+
+.box {
+    background: white;
+    width: 250px;
+    padding: 15px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.box:hover {
+    transform: translateY(-5px);
+}a
